@@ -1,4 +1,5 @@
 # No vpc_id / subnet_id set: both resources use the region's default VPC.
+#this is new instance
 resource "aws_security_group" "web" {
   name        = "${var.project_name}-sg"
   description = "Allow SSH and HTTP from the internet"
