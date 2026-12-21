@@ -28,6 +28,12 @@ variable "instance_type" {
   default     = "t3.micro"
 }
 
+variable "instance_type_2" {
+  description = "EC2 instance type for the second instance"
+  type        = string
+  default     = "c7i-flex.large"
+}
+
 variable "key_name" {
   description = "Name of an existing EC2 key pair"
   type        = string

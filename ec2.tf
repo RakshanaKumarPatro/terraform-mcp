@@ -35,3 +35,14 @@ resource "aws_instance" "web" {
     Name = "Mustafa"
   }
 }
+
+resource "aws_instance" "web2" {
+  ami                    = var.ami_id
+  instance_type          = var.instance_type_2
+  key_name               = var.key_name
+  vpc_security_group_ids = [aws_security_group.web.id]
+
+  tags = {
+    Name = "Mustafa-2"
+  }
+}
