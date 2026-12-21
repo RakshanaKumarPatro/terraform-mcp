@@ -13,3 +13,11 @@ resource "aws_s3_bucket_versioning" "this" {
     status = "Enabled"
   }
 }
+
+resource "aws_s3_bucket" "mcp" {
+  bucket = "mustafa-mcp-bukct.flm"
+
+  tags = {
+    Name = "mustafa-mcp-bukct.flm"
+  }
+}
