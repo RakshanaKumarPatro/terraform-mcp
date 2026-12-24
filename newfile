@@ -5,3 +5,17 @@ Important difference
 Git commands remain the same because both platforms use Git.
 
 Next practical task: Push the same local DevOps project to both GitHub and Bitbucket using two different remote names (origin and bitbucket).
+
+
+What should you learn in Bitbucket?
+Since you've already learned Git and GitHub, follow this short roadmap:
+1. Create a Bitbucket account.
+2. Create a workspace.
+3. Create a repository.
+4. Connect your AWS EC2 Git repository to Bitbucket.
+5. Push your local code to Bitbucket.
+6. Clone a Bitbucket repository.
+7. Create and manage branches.
+8. Create pull requests.
+9. Review and merge pull requests.
+10. Understand Bitbucket Pipelines (CI/CD).
