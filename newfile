@@ -1,12 +1,3 @@
-Important difference
-- Git = Version control system.
-- GitHub = Git hosting platform.
-- Bitbucket = Git hosting platform.
-Git commands remain the same because both platforms use Git.
-
-Next practical task: Push the same local DevOps project to both GitHub and Bitbucket using two different remote names (origin and bitbucket).
-
-
 What should you learn in Bitbucket?
 Since you've already learned Git and GitHub, follow this short roadmap:
 1. Create a Bitbucket account.
